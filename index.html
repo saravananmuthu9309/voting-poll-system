@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickPoll 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Polling System</h1>
+        
+        <div id="create-area">
+            <input type="text" id="poll-q" placeholder="Enter your question...">
+            <div id="options">
+                <input type="text" class="opt" placeholder="Option 1">
+                <input type="text" class="opt" placeholder="Option 2">
+            </div>
+            <button onclick="startPoll()">Launch Poll</button>
+        </div>
+
+        <div id="vote-area" style="display:none;">
+            <h2 id="display-q"></h2>
+            <div id="vote-options"></div>
+            <button onclick="handleVote()">Submit Vote</button>
+        </div>
+
+        <div id="result-area" style="display:none;">
+            <h2>Live Results</h2>
+            <div id="results-list"></div>
+            <button onclick="resetAll()">Create New Poll</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
